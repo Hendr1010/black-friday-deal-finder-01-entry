@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueFriday — Real Black Friday deals, checked today</title>
+<meta name="description" content="36 real Black Friday 2026 deals at Amazon, Best Buy, Walmart, Target and Newegg, each checked 27 Nov 2026 with an honest verdict: new low, great, good, or routine.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand">TrueFriday</p>
+    <h1>Real Black Friday deals, checked today.</h1>
+    <p class="lede">36 deals at 5 stores, each with its sale price, its usual price, when it was checked, and an honest verdict — including the ones that are barely deals at all.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">36</dd></div>
+      <div><dt>New lows</dt><dd id="stat-lows">7</dd></div>
+      <div><dt>Average cut</dt><dd id="stat-avg">—</dd></div>
+      <div><dt>Total you could save</dt><dd id="stat-saved">—</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="board">
+    <section class="toolbar" aria-label="Find a deal">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “vacuum”…" autocomplete="off">
+      </label>
+      <div class="chip-row" id="category-chips" role="group" aria-label="Category"></div>
+      <div class="select-row">
+        <label>Store
+          <select id="store-filter"></select>
+        </label>
+        <label>Minimum discount
+          <select id="discount-filter">
+            <option value="0" selected>Any discount</option>
+            <option value="25">25% off +</option>
+            <option value="40">40% off +</option>
+            <option value="50">50% off +</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort-filter">
+            <option value="verdict" selected>Best verdict</option>
+            <option value="discount">Biggest % off</option>
+            <option value="saved">Most saved</option>
+            <option value="price-low">Price ↑</option>
+            <option value="price-high">Price ↓</option>
+          </select>
+        </label>
+      </div>
+      <p id="count-line" aria-live="polite"></p>
+    </section>
+    <section id="grid" class="grid" aria-label="Deals"></section>
+    <footer class="foot">
+      <p>Every price was read in a deals source naming its store and checked 27 Nov 2026, 16:45 WIB. Prices can change or sell out — re-check the store page before you buy. Discounts are computed from the two prices shown, so they always add up. Verdicts: <strong>NEW LOW</strong> lowest price seen this year · <strong>GREAT</strong> 40%+ off or record-tying · <strong>GOOD</strong> a real cut · <strong>ROUTINE</strong> barely below usual — skip unless you need it now.</p>
+      <p>TrueFriday is an independent deal board, not affiliated with Amazon, Best Buy, Walmart, Target or Newegg. Store names are used only to say where each deal is sold.</p>
+    </footer>
+  </div>
+  <div id="detail" hidden></div>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
